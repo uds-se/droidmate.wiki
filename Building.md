@@ -1,4 +1,4 @@
-DroidMate is built with [Gradle](https://docs.gradle.org/current/userguide/userguide.html). A Gradle executable is shipped with DroidMate. 
+DroidMate is built with [Gradle](https://docs.gradle.org/current/userguide/userguide.html). A Gradle wrapper executable (gradlew) is shipped with DroidMate. 
 
 Each DroidMate commit is built with Travis CI, a continuous integration server. You can use it as a reference to troubleshoot your local build setup. Travis CI configuration file: `repo/.travis.yml`. To view the full, detailed log of the build done on the CI server, click on this label => [![Build Status](https://travis-ci.org/uds-se/droidmate.svg?branch=master)](https://travis-ci.org/uds-se/droidmate).
 
