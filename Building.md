@@ -2,7 +2,7 @@ DroidMate is built with [Gradle](https://docs.gradle.org/current/userguide/userg
 
 Each DroidMate commit is built with Travis CI, a continuous integration server. You can use it as a reference to troubleshoot your local build setup. Travis CI configuration file: `repo/.travis.yml`. To view the full, detailed log of the build done on the CI server, click on this label => [![Build Status](https://travis-ci.org/uds-se/droidmate.svg?branch=master)](https://travis-ci.org/uds-se/droidmate).
 
-## Requirements ##
+## Environment ##
 
 To be able to build DroidMate on your local machine, you will need JDK, Android SDK with Android 4 and 6, Apache Ant, gnuplot 4+ with `pdf` terminal and some environment variables set to appropriate values.
 
@@ -18,7 +18,7 @@ To configure your local setup, do the following:
   * Tools / Android SDK Platform-tools 26.0.2
   * Tools / Android SDK Build-tools 26.2.2
   * Android 6.0 (API 23) / SDK Platform
-  * Android 7.2 (API 25) / SDK Platform
+  * Android 7.1 (API 25) / SDK Platform
   * Extras / Android Support Repository
   * Extras / Google Play services
   * Extras / Google USB Driver (if your OS requires it)
@@ -37,3 +37,7 @@ To build DroidMate navigate to `repo/dev/droidmate` and execute
 ```
 
 Gradle will automatically download all dependencies (libraries) and compile it.
+
+If the last step finished with `BUILD SUCCESSFUL` you successfully built DroidMate and successfully ran all regression tests that do not require an Android device.
+
+**If the OS doesn't allow the Gradle wrapper to be executed run: `chmod +x gradlew`**
