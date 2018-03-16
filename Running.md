@@ -20,6 +20,13 @@ This jar can be executed using `java -jar shadow-*-all.jar`, plus command line a
 
 If not command line arguments are provided, DroidMate will read command line arguments from a local `args.txt` file if available
 
+#### Example ####
+
+```
+java -jar droidmate.jar -apksDir=/home/test/apks -randomSeed=0 -resetEvery=100 -actionsLimit=500
+```
+
+
 ### Importing as dependency into your project ###
 
 See the dedicated [importing DroidMate as a dependency](https://github.com/uds-se/droidmate/wiki/Importing-droidmate) page for more information.
