@@ -35,9 +35,25 @@ See the dedicated [importing DroidMate as a dependency](https://github.com/uds-s
 
 **!!! Please note: this method of running DroidMate is not recommended. Instead, use the API from your Java app as described above.**
 
-DroidMate is currently shipped with a basic set of profiles for Intellij IDEA (tested with 2017.2 and 2017.3) which can be straightly executed. They include commands to inline apps and explore.
+DroidMate is shipped with a predefined set of run configurations for Intellij IDEA (tested with 2017.2 and 2017.3) . They exist to assist you to get started with running DroidMate from IDE while developing it. They include commands to inline and explore apps. [Set up Intellij](https://github.com/uds-se/droidmate/wiki/Setting-up-Intellij), if necessary.
 
-To access DroidMate with the Intellij profiles, open the `repo/dev/droidmate` directory with Intellij (`File -> New -> Project from Existing Sources`) and refresh the Gradle projects.
+If you want to use DroidMate API from your Java program, without editing DroidMate sources, please see `repo/RUNNING.md`.
+
+#### Application run configs
+
+The `Explore apks randomSeed=0 reset=30 actionsLimit=50` run configuration show you example ways of running DroidMate. You can ignore run configs in `Reporting` folder. They are either deprecated or experimental. In both cases they are not supported.
+
+#### Gradle run configs
+
+Use `clean` to reset everything, `build install` to build everything and install to local maven repository, and `testDevice` to run tests requiring device.
+ 
+#### JUnit run configs
+
+`FastRegressionTestSuite` is the main test suite of DroidMate, it can be executed by the IDE or run by the `:projects:command:test` Gradle task.  `Explores monitored apk on a real device api23` is being run by `:projects:command:testDevice` Gradle task.
+
+The root of all test suites is `org.droidmate.test_suites.AllTestSuites`.
+
+
 
 ## Required input
 
