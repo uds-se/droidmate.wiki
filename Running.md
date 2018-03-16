@@ -37,6 +37,8 @@ See the dedicated [importing DroidMate as a dependency](https://github.com/uds-s
 
 DroidMate is currently shipped with a basic set of profiles for Intellij IDEA (tested with 2017.2 and 2017.3) which can be straightly executed. They include commands to inline apps and explore.
 
+To access DroidMate with the Intellij profiles, open the `repo/dev/droidmate` directory with Intellij (`File -> New -> Project from Existing Sources`) and refresh the Gradle projects.
+
 ## Required input
 
 DroidMate reads as input all `.apk` files located in the directory specified by the `-apksDir` parameter
