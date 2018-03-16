@@ -1,0 +1,39 @@
+DroidMate is built with [Gradle](https://docs.gradle.org/current/userguide/userguide.html). A Gradle executable is shipped with DroidMate. 
+
+Each DroidMate commit is built with Travis CI, a continuous integration server. You can use it as a reference to troubleshoot your local build setup. Travis CI configuration file: `repo/.travis.yml`. To view the full, detailed log of the build done on the CI server, click on this label => [![Build Status](https://travis-ci.org/uds-se/droidmate.svg?branch=master)](https://travis-ci.org/uds-se/droidmate).
+
+## Requirements ##
+
+To be able to build DroidMate on your local machine, you will need JDK, Android SDK with Android 4 and 6, Apache Ant, gnuplot 4+ with `pdf` terminal and some environment variables set to appropriate values.
+
+To configure your local setup, do the following:
+
+#### Required ####
+
+* Install Java Development Kit (JDK) 8. Set `JAVA_HOME` environment variable to point to its location.
+* Install Android SDK. Set `ANDROID_HOME` environment variable to point to its location.
+* Install gnuplot 5.0 or newer, e.g. [from sourceforge](https://sourceforge.net/projects/gnuplot/files/gnuplot) and add `gnuplot/bin` directory to the `PATH` environment variable.
+  * On Mac OS X you will have to install gnuplot together with `pdf` terminal. Using homebrew you can do this by doing `brew install gnuplot --with-cairo`.
+* Run SDK Manager of Android SDK with admin rights. Select and install the following packages:
+  * Tools / Android SDK Platform-tools 26.0.2
+  * Tools / Android SDK Build-tools 26.2.2
+  * Android 6.0 (API 23) / SDK Platform
+  * Android 7.2 (API 25) / SDK Platform
+  * Extras / Android Support Repository
+  * Extras / Google Play services
+  * Extras / Google USB Driver (if your OS requires it)
+  * Extras / Intel x86 Emulator Accelerator (HAXM Installer) (if you want to use emulator on Windows)
+
+#### Recommended ####
+  * Android 6.0 (API 23) / Sources for Android SDK (optional, but recommended)
+  * Android 6.0 (API 23) / Documentation for Android SDK (optional, but recommended)
+
+## Building ##
+
+To build DroidMate navigate to `repo/dev/droidmate` and execute
+
+```
+./gradlew clean build
+```
+
+Gradle will automatically download all dependencies (libraries) and compile it.
