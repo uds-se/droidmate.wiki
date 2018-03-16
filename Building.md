@@ -30,14 +30,40 @@ To configure your local setup, do the following:
 
 ## Building ##
 
+### Standard build ### 
+
 To build DroidMate navigate to `repo/dev/droidmate` and execute
+
+```
+./gradlew build
+```
+
+**If the OS doesn't allow the Gradle wrapper to be executed run: `chmod +x gradlew`**
+
+Gradle will automatically download all dependencies (libraries), compile and execute the regression tests which do not require an Android device. If the last step finished with `BUILD SUCCESSFUL` you successfully built DroidMate.
+
+### Build without tests ###
+
+To build DroidMate without executing the tests use:
+
+```
+./gradlew build -x test
+```
+
+### Run tests only ###
+
+To run tests without building DroidMate use:
+
+```
+./gradlew test
+```
+
+### Full rebuild ### 
+
+While Gradle automatically identifies and recompile changes in your source code during the build task, you can force it to recompile all files using:
 
 ```
 ./gradlew clean build
 ```
 
-Gradle will automatically download all dependencies (libraries) and compile it.
-
-If the last step finished with `BUILD SUCCESSFUL` you successfully built DroidMate and successfully ran all regression tests that do not require an Android device.
-
-**If the OS doesn't allow the Gradle wrapper to be executed run: `chmod +x gradlew`**
+This will ensure that your compiled files are up-to-date.
