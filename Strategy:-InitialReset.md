@@ -4,7 +4,7 @@ This strategy is active only in the first action of the exploration. Its goal is
 
 *This is the only strategy which cannot be deactivated.*
 
-## Example
+## Scenario
 
 Before starting an exploration the app to be tested must be started.
 
