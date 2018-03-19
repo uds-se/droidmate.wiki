@@ -6,3 +6,7 @@ Reset:
 * AppCrashedReset
 * InitialReset
 * IntervalReset
+
+Terminate:
+* ActionBasedTerminate
+* TimeBasedTerminate
