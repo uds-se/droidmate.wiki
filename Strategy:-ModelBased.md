@@ -1,6 +1,6 @@
 ## Description
 
-This strategy uses a biased random strategy to select the items. The bias is given by the class membership probability of each widget, computed against a statically mined interaction model.
+This strategy uses a biased random strategy to select the items. It randomly selects a widget which has been classified as "with event" by a statically mined interaction model.
 
 It then randomly generates a *click* or *long click* event.
 
