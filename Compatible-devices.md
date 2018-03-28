@@ -1,3 +1,5 @@
+## Devices
+
 DroidMate works on the following physical device models running Android 6.0 (API 23), 7.0 (API24) and 7.1 (API25):
 
 * Google Nexus 5X
@@ -21,3 +23,30 @@ You can check the package name by doing the following:
 * click on the top level `FrameLayout` and look at `package`.
 
 The device model can be obtained from the system information section of the device `settings`.
+
+## Emulators
+
+DroidMate offers limited support to emulators. It can only be run on original (not `inlined` apks), which do not allow API monitoring.
+
+The following emulators are currently supported:
+
+**Nexus 5X API 23**
+```
+product:sdk_google_phone_x86 
+model:Android_SDK_built_for_x86 
+device:generic_x86
+```
+
+**Nexus 5X API 24**
+```
+product:sdk_google_phone_x86 
+model:Android_SDK_built_for_x86 
+device:generic_x86 
+```
+
+**Nexus 5X API 25**
+```
+product:sdk_google_phone_x86 
+model:Android_SDK_built_for_x86 
+device:generic_x86
+```
