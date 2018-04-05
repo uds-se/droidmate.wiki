@@ -12,7 +12,7 @@ To run DroidMate you can create an executable jar with all dependencies using:
 ```
 cd repo/dev/droidmate
 
-./gradlew :projects:shadowJar
+./gradlew shadowJar
 ```
 The executable jar will be generated under `repo/dev/droidmate/projects/command/build/libs` with the name `shadow-*-all.jar`.  
 
