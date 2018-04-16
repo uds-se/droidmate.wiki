@@ -3,6 +3,5 @@ To import DroidMate on different projects it is recommended to install it into i
 Than can be done automatically thought Gradle with the following command:
 
 ```
-cd repo/dev/droidmate
-gradlew build install
+./gradlew build install
 ```
