@@ -1,7 +1,7 @@
 DroidMate monitors APIs during execution using ArtHook. The list of monitored APIs has to be provided during build.
 
 ## Updating the list of monitored APIs ##
-DroidMate reads information from the `repo/dev/droidmate/projects/resources/monitored_apis.json` file to build its monitoring layer.
+DroidMate reads information from the `projects/resources/monitored_apis.json` file to build its monitoring layer.
 
 #### Create new API ####
 
@@ -59,7 +59,7 @@ It is now possible to apply individual policies for each monitored API. The foll
 
 The API policies should be added to the file located at:
 
-`repo/dev/droidmate/projects/resources/api_policies.txt`
+`projects/resources/api_policies.txt`
 
 This file contains instructions and examples of policies.
 
