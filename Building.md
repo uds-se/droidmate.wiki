@@ -30,7 +30,7 @@ To configure your local setup, do the following:
 
 ## Building ##
 
-### Standard build ### 
+### Standard build 
 
 To build DroidMate execute
 
