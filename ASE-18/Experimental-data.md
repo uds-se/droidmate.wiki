@@ -1,4 +1,4 @@
-This page contains the per app results for the dataset evaluated for the ASE'18, Droidmate-2 submission.
+This page contains the experimental data for DroidMate-2, including per app results, for the dataset evaluated for the ASE'18.
 
 Table data (Numbers):
 * [Results](/uploads/f9687fbb00654b3d07c1a5bc33550100/summarized_results.numbers)
