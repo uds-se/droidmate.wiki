@@ -1,1 +1,0 @@
-[com.lubosmikusiak.articuli.derdiedas.pdf](/uploads/b0371ac7345ec8a9d4c4e697b515fe0f/com.lubosmikusiak.articuli.derdiedas.pdf)
