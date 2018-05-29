@@ -8,8 +8,7 @@ If you want to compile the project on your own you will need:
 1. after cloning the DM-2 repository switch into its directory
 2. run `gradlew build install`
 3. deployment:
-  * if you want to include DM-2 into your own project then deploy to maven local with `gradlew p
-ublishToMavenLocal`
+  * if you want to include DM-2 into your own project as dependency you need to deploy to maven local with `gradlew publishToMavenLocal`
   * if you want to generate a runnable jar run `gradlew shadowJar` (it will be generated in the build directory of the API module)
 
 Then to include DM-2 into your own project you have to include the dependency, e.g. for Gradle (the version string has to be the version from the cloned DM-2 projects' gradle.build file)
