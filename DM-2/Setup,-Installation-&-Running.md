@@ -21,6 +21,6 @@ Then to include DM-2 into your own project you have to include the dependency, e
 You can run the Main in the API module or the runnable jar without any parameters if you put your apks in DM-2's local apks dir.
 However, you most likely want to configure some behavior e.g. with 
 ```
-java -jar DM-2.jar -config <pathToCustomConfigFile> --Selectors_actionLimit=200
+java -jar DM-2.jar -config <pathToCustomConfigFile> --Selectors-actionLimit=200
 ```
 to run with your custom configuration for 200 actions. Possible configuration parameters are listed in the default configuration *defaultConfig.properties* file in the core module.
