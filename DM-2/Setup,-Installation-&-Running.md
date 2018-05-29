@@ -2,7 +2,7 @@
 If you want to compile the project on your own you will need:
 * Android SDK
 * Java 8
-* TODO check & update [original requirements](Building) 
+* TODO check & update [original requirements](DroidMate-(original)/Building) 
 
 # Compilation & Deployment
 1. after cloning the DM-2 repository switch into its directory
