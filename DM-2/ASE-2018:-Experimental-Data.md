@@ -2,7 +2,7 @@ This page contains the experimental data for DroidMate-2, including per app resu
 
 Coverage per app (average of 10 runs):
 
-|App | DM-2 | DroidBot | Monkey|
+|Tested App | DM-2 | DroidBot | Monkey|
 |:-------|:----:|:--------:|:------:|
 |a2dp.Vol |  47%  |  27%    |  18%  |
 |com.android.keepass| 43% | 35% | 27% |
@@ -16,7 +16,7 @@ Coverage per app (average of 10 runs):
 |de.delusions.measure|51%|55%|36%|
 |de.drhoffmannsoft.pizza|74%|72%|74%|
 |de.homac.Mirrored| 68% | 53% | 29% |
-|overall average|49%|41%|28%|
+|***OVERALL AVERAGE***|**49%**|**41%**|**28%**|
 
 Table data (Numbers):
 * [Results](/uploads/f9687fbb00654b3d07c1a5bc33550100/summarized_results.numbers)
