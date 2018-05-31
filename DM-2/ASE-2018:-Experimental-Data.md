@@ -18,12 +18,11 @@ Coverage per app (average of 10 runs):
 |de.homac.Mirrored| 68% | 53% | 29% |
 |***OVERALL AVERAGE***|**49%**|**41%**|**28%**|
 
-Table data (Numbers):
-* [Results](/uploads/f9687fbb00654b3d07c1a5bc33550100/summarized_results.numbers)
+Table data (Excel):
+* [Results](/uploads/6f9e581160fca237ea1ce4af42e91b09/summarized_results.xlsx)
 
 Overall results for statement coverage over time (PDF):
-* [Overall results](/uploads/93eed4b3314eeaae2345ecb343465324/overall.pdf)
-
+* [Overall results](/uploads/cc5716cc908b98d7e2ac2a902fca4d77/overall.pdf)
 Coverage statement coverage over time per app (PDF):
 * [a2dp.Vol_137](/uploads/496338cfa351a2d8970dcd8a5372a0c3/a2dp.Vol_137.pdf)
 * [com.android.keepass_154](/uploads/a98d427f7f7908bd8d88ad8ef1373f7c/com.android.keepass_154.pdf)
