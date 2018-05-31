@@ -4,6 +4,9 @@ DroidMate is developed with IntelliJ IDEA using the directory-based project form
 * Android Support plugin.
 * Kotlin plugin.
 
-After opening an IntelliJ project (e.g. `repo/dev/droidmate`), run `Refresh all Gradle projects` from `Gradle` plugin toolbar. After this you should be able to `Build -> Make Project` and run the tests (see section below).
+In addition, the IDE build/run actions should be delegated to gradle in the `Build. Execution, Deployment -> Gradle -> Runner` menu. 
 
-If you run into problems, please see the IntelliJ section in `repo/TROUBLESHOOTING.md`.
+After opening Intellij, import DroidMate as a Gradle project and run `Refresh all Gradle projects` from the `Gradle` plugin toolbar. 
+
+After this initial configuration you should be able to `Build -> Make Project` and run the tests.
+

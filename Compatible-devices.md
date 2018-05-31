@@ -50,3 +50,10 @@ product:sdk_google_phone_x86
 model:Android_SDK_built_for_x86 
 device:generic_x86
 ```
+
+**Nexus 5X API 26**
+```
+product:sdk_google_phone_x86 
+model:Android_SDK_built_for_x86 
+device:generic_x86
+```

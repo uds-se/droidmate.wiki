@@ -4,7 +4,7 @@ Each DroidMate commit is built with Travis CI, a continuous integration server. 
 
 ## Environment ##
 
-To be able to build DroidMate on your local machine, you will need JDK, Android SDK with Android 4 and 6, Apache Ant, gnuplot 4+ with `pdf` terminal and some environment variables set to appropriate values.
+To be able to build DroidMate on your local machine, you will need JDK, Android SDK with Android 6, gnuplot 5 with `pdf` terminal and some environment variables set to appropriate values.
 
 To configure your local setup, do the following:
 
@@ -16,7 +16,7 @@ To configure your local setup, do the following:
   * On Mac OS X you will have to install gnuplot together with `pdf` terminal. Using homebrew you can do this by doing `brew install gnuplot --with-cairo`.
 * Run SDK Manager of Android SDK with admin rights. Select and install the following packages:
   * Tools / Android SDK Platform-tools 26.0.2
-  * Tools / Android SDK Build-tools 26.2.2
+  * Tools / Android SDK Build-tools
   * Android 6.0 (API 23) / SDK Platform
   * Android 7.1 (API 25) / SDK Platform
   * Extras / Android Support Repository
@@ -30,9 +30,9 @@ To configure your local setup, do the following:
 
 ## Building ##
 
-### Standard build ### 
+### Standard build 
 
-To build DroidMate navigate to `repo/dev/droidmate` and execute
+To build DroidMate execute
 
 ```
 ./gradlew build
