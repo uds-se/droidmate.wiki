@@ -1,8 +1,21 @@
 # Setup
 If you want to compile the project on your own you will need:
-* Android SDK
-* Java 8
-* TODO check & update [original requirements](https://github.com/uds-se/droidmate/wiki/DroidMate(original):-Building) 
+* Android SDK (with configured `ANDROID_HOME` environment variable)
+* Java 8 (with configured `JAVA_HOME` environment variable)
+* Python 2.7
+* [Gnuplot 5.0 or newer](https://sourceforge.net/projects/gnuplot/files/gnuplot). Add `gnuplot/bin` directory to the `PATH` environment variable.
+  * On Mac OS X you will have to install gnuplot together with `pdf` terminal. Using homebrew you can do this by doing `brew install gnuplot --with-cairo`.
+* Android SDK packages:
+  * Tools / Android SDK Platform-tools 26.0.2
+  * Tools / Android SDK Build-tools
+  * Android 6.0 (API 23) / SDK Platform
+  * Android 7.1 (API 25) / SDK Platform
+  * Extras / Android Support Repository
+  * Extras / Google Play services
+  * Extras / Google USB Driver (if your OS requires it)
+  * Extras / Intel x86 Emulator Accelerator (HAXM Installer) (if you want to use emulator on Windows)
+
+__Note__: In case of problems configuring Droidmate, check the Travis CI configuration file (.travis.yml) in the project's root directory.
 
 # Compilation & Deployment
 1. after cloning the DM-2 repository switch into its directory
