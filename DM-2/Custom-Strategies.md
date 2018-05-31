@@ -18,6 +18,7 @@ Then all you need is to define a selector, such that DM-2 knows with which prior
 import org.droidmate.ExplorationAPI
 import org.droidmate.exploration.StrategySelector
 
+class Main {
 @JvmStatic fun main(args: Array<String>) {
   val cfg = ExplorationAPI.config(args)
   val seleniumStrategy = SeleniumStrategy()
@@ -29,6 +30,7 @@ import org.droidmate.exploration.StrategySelector
 					, selectors = listOf(customStrategySelector)
 //					, reportCreators = org.droidmate.command.ExploreCommand.defaultReportWatcher(cfg)
 			)
+}
 }
 ```
 If you want to use the default strategies, you should add them to the strategies list and the selectors collection. You can use `org.droidmate.command.ExploreCommand.getDefaultSelectors(cfg)` and `org.droidmate.command.ExploreCommand.getDefaultStrategies(cfg)` for this.
