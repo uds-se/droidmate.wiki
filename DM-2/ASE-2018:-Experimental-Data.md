@@ -23,6 +23,7 @@ Table data (Excel):
 
 Overall results for statement coverage over time (PDF):
 * [Overall results](/uploads/cc5716cc908b98d7e2ac2a902fca4d77/overall.pdf)
+
 Coverage statement coverage over time per app (PDF):
 * [a2dp.Vol_137](/uploads/496338cfa351a2d8970dcd8a5372a0c3/a2dp.Vol_137.pdf)
 * [com.android.keepass_154](/uploads/a98d427f7f7908bd8d88ad8ef1373f7c/com.android.keepass_154.pdf)
