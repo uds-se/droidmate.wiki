@@ -1,4 +1,6 @@
 The project is written in Kotlin but fully Java compatible.
+
+
 Writing a new strategy can be as easy as
 ```kotlin
 import org.droidmate.exploration.actions.AbstractExplorationAction
