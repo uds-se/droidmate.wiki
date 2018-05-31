@@ -1,4 +1,4 @@
-This page contains the experimental data for DroidMate-2, including per app results, for the dataset evaluated for the ASE'18.
+This page contains the experimental data for DroidMate-2, including per app results, for the dataset evaluated for the ASE'18. For convenience you can use a precompiled [runnable jar](https://github.com/uds-se/droidmate/blob/release/jars/DM2-1.0-RC1.jar) to easily try it out.
 
 Coverage per app (average of 10 runs):
 
@@ -19,6 +19,7 @@ Coverage per app (average of 10 runs):
 |***OVERALL AVERAGE***|**49%**|**41%**|**28%**|
 
 Table data (Excel):
-* [Results]
+* [Results](https://github.com/uds-se/droidmate/blob/release/doc/ASE-2018/summarized_results.xlsx)
+
 Overall results for statement coverage over time (PDF):
-* [Overall results]
+* [Overall results](https://github.com/uds-se/droidmate/blob/release/doc/ASE-2018/overall.pdf)
