@@ -6,7 +6,9 @@ If you want to compile the project on your own you will need:
 
 # Compilation & Deployment
 1. after cloning the DM-2 repository switch into its directory
-2. run `gradlew build install`
+2. To import DroidMate on different projects it is recommended to install it into a local Maven repository and use it as a local dependency.
+That can be done automatically throught Gradle with the following command:
+`gradlew build install`
 3. deployment:
   * if you want to include DM-2 into your own project as dependency you need to deploy to maven local with `gradlew publishToMavenLocal`
   * if you want to generate a runnable jar run `gradlew shadowJar` (it will be generated in the build directory of the API module)
