@@ -1,4 +1,4 @@
-This page contains the experimental data for DroidMate-2 (DM-2), including per app results, for the dataset evaluated for the ASE'18. For convenience you can use a precompiled [runnable jar](https://github.com/uds-se/droidmate/blob/release/jars/DM2-1.0-RC1.jar) to easily try it out.
+This page contains the experimental data for DroidMate-2 (DM-2), including per app results, for the dataset evaluated for the ASE'18. For convenience you can use a precompiled [runnable jar](https://github.com/uds-se/droidmate/blob/release/jars/DM2-1.0-RC1.jar) to easily try it out. Note that the updated source code is in the DEV branch.
 
 You can watch a demo video of DM-2, running on a modified OpenSTF device farm on Bart Runner [here](https://youtu.be/6SBRb0qWEIw).
 
