@@ -15,7 +15,7 @@ To configure your local setup, do the following:
 * Install gnuplot 5.0 or newer, e.g. [from sourceforge](https://sourceforge.net/projects/gnuplot/files/gnuplot) and add `gnuplot/bin` directory to the `PATH` environment variable.
   * On Mac OS X you will have to install gnuplot together with `pdf` terminal. Using homebrew you can do this by doing `brew install gnuplot --with-cairo`.
 * Run SDK Manager of Android SDK with admin rights. Select and install the following packages:
-  * Tools / Android SDK Platform-tools 26.0.2
+  * Tools / Android SDK Platform-tools 27.0.3
   * Tools / Android SDK Build-tools
   * Android 6.0 (API 23) / SDK Platform
   * Android 7.1 (API 25) / SDK Platform
