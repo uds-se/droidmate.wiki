@@ -14,4 +14,5 @@ DroidMate can be run from command line (as en executable Jar) or extended throug
 Currently, DroidMate can click and long-click the AUE’s GUI, restart the AUE,  press ‘back’ button and it can terminate the exploration. Any of this is called an **exploration action**. DroidMate’s **exploration strategy pool** decides which exploration action to execute based on the current UI state, derived from the XML representation of the currently visible device GUI (**GUI snapshot**), the visual UI state (**GUI screenshot**) and the set of Android framework methods that have been called after last exploration action (**API calls**). All components of DroidMate can be used out-of-the-box or extended with custom features.
 
 An executable example of how to create your own extensions to Droidmate can be found in `repo/droidmate_usage_examples`
+
 For more information, please see the papers available on the website linked above.
