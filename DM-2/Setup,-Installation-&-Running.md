@@ -7,7 +7,7 @@ If you want to compile the project on your own you will need:
 ```
 brew cask install android-sdk
 AH=/usr/local/Caskroom/android-sdk/`ls /usr/local/Caskroom/android-sdk/`
-echo "export ANDROID_HOME=\"$AH"" >>${HOME}/.bash_profile
+echo "export ANDROID_HOME=\"$AH\"" >>${HOME}/.bash_profile
 ```
 
 * Java 8
