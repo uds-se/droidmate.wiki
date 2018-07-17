@@ -1,8 +1,19 @@
 # Setup
 If you want to compile the project on your own you will need:
 * Android SDK
+ * set the variable ANDROID_HOME to the installation path
+ * on MacOS you can simply run:
+ 
+```
+brew cask install android-sdk
+AH=/usr/local/Caskroom/android-sdk/`ls /usr/local/Caskroom/android-sdk/`
+echo "export ANDROID_HOME=\"$AH"" >>${HOME}/.bash_profile
+```
+
 * Java 8
-* TODO check & update [original requirements](DroidMate-(original)/Building) 
+ * set JAVA_HOME varriable
+* install the required android packages
+ * run `sdkmanager "build-tools;27.0.3" "tools" "platforms;android-23" "platforms;android-25" "extras;android;m2repository" "extras;google;google_play_services" "extras;intel;Hardware_Accelerated_Execution_Manager" "platform-tools"`
 
 # Compilation & Deployment
 1. after cloning the DM-2 repository switch into its directory
