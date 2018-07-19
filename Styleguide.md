@@ -5,6 +5,7 @@ The following outlines the most important aspects.
 
 ## Formatting
 * Place curly braces in the end of the line where the construct begins and the closing brace on a separated line aligned vertically with the opening construct.
+
 ```kotlin
 if (elements != null) {
     for (element in elements) {
