@@ -1,9 +1,9 @@
 DroidMate monitors APIs during execution using ArtHook. The list of monitored APIs has to be provided during build.
 
-## Updating the list of monitored APIs ##
+# Updating the list of monitored APIs
 DroidMate reads information from the `projects/resources/monitored_apis.json` file to build its monitoring layer.
 
-#### Create new API ####
+## Create new API 
 
 To monitor a new API create an entry with the following information:
 
@@ -50,7 +50,7 @@ After you make your changes, do a [build](https://github.com/uds-se/droidmate/wi
 To test if DroidMate successfully monitored your modified API list, observe the logcat output
 while the explored application is started. You will see 100+ messages tagged `Instrumentation`. If there were any failures, the messages will say so.
 
-## Restricting individual APIs
+# Restricting individual APIs
 
 It is now possible to apply individual policies for each monitored API. The following API policies are available:
 * __Allow__: Executes the code contained in the `invokeAPICode` tag.
@@ -59,9 +59,22 @@ It is now possible to apply individual policies for each monitored API. The foll
 
 The API policies should be added to the file located at:
 
-`projects/resources/api_policies.txt`
+`repo/projects/resources/api_policies.txt`
 
 This file contains instructions and examples of policies.
 
 In order to change policies without recompiling DroidMate, it is possible to use the `-replaceExtractedResources` switch to prevent DroidMate from overriding the policy definition file in the `temp_extracted_resources` directory during execution. In this case it is just necessary to update the file in the directory and DroidMate will activate the new policies.
 
+# Preparing apps for API monitoring
+
+While DroidMate can explore normal apps, it is intended to run on `inlined` ones. When run on inlined apks, DroidMate is able to monitor which Android APIs are being acessed. For normal APKs it can only measure the exploration coverage.
+
+To inline apps run DroidMate with `-inline` argument. The original app files (apks) will be retained and new inlines apk files will be created.
+
+Inlined apks can be distinguished by an `-inlined` suffix in their name.
+
+** Example (assuming executable Jar) **
+
+```
+java -jar DM-2.jar -ExecutionMode-explore=false --ExecutionMode-inline=true --Exploration-apksDir=/home/test/apks
+```
