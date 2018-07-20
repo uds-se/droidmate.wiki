@@ -67,9 +67,9 @@ In order to change policies without recompiling DroidMate, it is possible to use
 
 # Preparing apps for API monitoring
 
-While DroidMate can explore normal apps, it is intended to run on `inlined` ones. When run on inlined apks, DroidMate is able to monitor which Android APIs are being acessed. For normal APKs it can only measure the exploration coverage.
+While DroidMate can explore normal apps, it is intended to run on `inlined` ones. When run on inlined apks, DroidMate is able to monitor which Android APIs are being acessed. For normal APKs it can only measure the exploration coverage. **Note: Inlined apps do not work on emulators.**
 
-To inline apps run DroidMate with `-inline` argument. The original app files (apks) will be retained and new inlines apk files will be created.
+To inline apps, run DroidMate in inline mode, instead of its default explore. The original app files (apks) will be retained and new inlines apk files will be created.
 
 Inlined apks can be distinguished by an `-inlined` suffix in their name.
 
