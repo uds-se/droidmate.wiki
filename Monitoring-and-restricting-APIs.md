@@ -63,7 +63,7 @@ The API policies should be added to the file located at:
 
 This file contains instructions and examples of policies.
 
-In order to change policies without recompiling DroidMate, it is possible to use the `-replaceExtractedResources` switch to prevent DroidMate from overriding the policy definition file in the `temp_extracted_resources` directory during execution. In this case it is just necessary to update the file in the directory and DroidMate will activate the new policies.
+In order to change policies without recompiling DroidMate, it is possible to use the `--Deploy-replaceResources=false` switch to prevent DroidMate from overriding the policy definition file in the `temp_extracted_resources` directory during execution. In this case it is just necessary to update the file in the directory and DroidMate will activate the new policies.
 
 # Preparing apps for API monitoring
 
@@ -73,7 +73,7 @@ To inline apps run DroidMate with `-inline` argument. The original app files (ap
 
 Inlined apks can be distinguished by an `-inlined` suffix in their name.
 
-** Example (assuming executable Jar) **
+**Example (assuming executable Jar)**
 
 ```
 java -jar DM-2.jar -ExecutionMode-explore=false --ExecutionMode-inline=true --Exploration-apksDir=/home/test/apks
