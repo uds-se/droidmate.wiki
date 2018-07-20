@@ -16,6 +16,8 @@ Currently, DroidMate can click and long-click the AUE’s GUI, restart the AUE, 
 **Useful information**
   * [Build](DM-2/Building)
   * [Deploy](DM-2/Deploying)
+  * [Extend] (DM-2/Extending)
+  * [Monitor and restrict APIs] (DM-2/Monitoring-and-restricting-APIs)
   * [List of compatible devices](DM-2/Compatible-devices)
 
 An executable example of how to create your own extensions to DroidMate can be found in `repo/droidmate_usage_examples`
