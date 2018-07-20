@@ -4,7 +4,7 @@ Each DroidMate commit is built with Travis CI, a continuous integration server. 
 
 ## Environment ##
 
-To be able to build DroidMate on your local machine, you will need JDK, Android SDK with Android 6, gnuplot 5 with `pdf` terminal and some environment variables set to appropriate values.
+To be able to build DroidMate on your local machine, you will need JDK, Android SDK with Android 6 and 7.1, gnuplot 5 with `pdf` terminal and some environment variables set to appropriate values.
 
 To configure your local setup, do the following:
 
@@ -27,6 +27,8 @@ To configure your local setup, do the following:
 #### Recommended ####
   * Android 6.0 (API 23) / Sources for Android SDK (optional, but recommended)
   * Android 6.0 (API 23) / Documentation for Android SDK (optional, but recommended)
+  * Android 7.1 (API 25) / Sources for Android SDK (optional, but recommended)
+  * Android 7.1 (API 25) / Documentation for Android SDK (optional, but recommended)
 
 ## Building ##
 
