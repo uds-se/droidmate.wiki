@@ -63,12 +63,11 @@ Short comments can be placed on a single line:
 /** This is a short documentation comment. */
 ```
 
-### Source file organization
+## Source file organization
 
-## Class layout
-Can be discussed
+### Class layout
 
-
+Use a single class per file, unless otherwise required (e.g. for sealed classes and their sub-classes)
 
 
 
