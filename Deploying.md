@@ -11,5 +11,5 @@ If you want to include DM-2 into your own project as dependency you need to depl
 Then to include DM-2 into your own project you have to include the dependency, e.g. for Gradle (the version string has to be the version from the cloned DM-2 projects' gradle.build file)
 
 ```gradle
-  compile group: 'org.droidmate', name: 'droidmate-2', version: '1.0-RC3'
+  compile group: 'org.droidmate', name: 'droidmate-2', version: '1.0-RC4'
 ```
