@@ -7,7 +7,9 @@ DroidMate works on the following physical device models running Android 6.0 (API
 * Google Nexus 7 2013
 * Google Nexus 9
 * Google Pixel C
+* Google Pixel XL
 * Huawei Honor 8
+* OnePlus A0001
 
 It also works on emulators, but with limitations. It works fully on the slow, ARM-based emulators. In the fast x86 emulators, DroidMate cannot work with _inlined_ (see `repo/RUNNING.md`) apks and thus, cannot monitor calls to Android framework. This limitation comes from the internal API monitoring libraries, which are only compatible with ARM architecture, not x86.
 
