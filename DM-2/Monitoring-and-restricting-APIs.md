@@ -1,6 +1,7 @@
 DroidMate monitors APIs during execution using ArtHook. The list of monitored APIs has to be provided during build.
 
 # Updating the list of monitored APIs
+
 DroidMate reads information from the `projects/resources/monitored_apis.json` file to build its monitoring layer.
 
 ## Create new API 
