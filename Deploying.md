@@ -13,3 +13,13 @@ Then to include DM-2 into your own project you have to include the dependency, e
 ```gradle
   compile group: 'org.droidmate', name: 'droidmate-2', version: '1.0-RC4'
 ```
+
+If you prefer to use the up-to-date version from Jitpack you can use the following commands:
+
+```gradle
+repositories {
+    maven { url 'https://jitpack.io' }
+}
+
+compile "com.github.uds-se.droidmate:droidmate-2:master-SNAPSHOT"
+```
