@@ -2,7 +2,7 @@ DroidMate can be deployed as a runnable Jar or as a project dependency.
 
 ## As a Runnable Jar
 
-If you want to generate a runnable jar run `gradlew shadowJar` (it will be generated in the build directory of the API module [`repo/projects/pcComponents/API/build/libs`])
+If you want to generate a runnable jar run `gradlew shadowJar` (it will be generated in the main build directory  [`repo/build/libs/droidmate*-all.jar`])
 
 ## As a project dependency
 
