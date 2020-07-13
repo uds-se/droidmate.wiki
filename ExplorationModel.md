@@ -1,1 +1,1 @@
-The exploration model is published at https://github.com/Hotzkow/ExplorationModel please note that all documentation (i.e. a Jupyter-notebook with examples) is placed at that repository.
+The exploration model is published at https://github.com/Hotzkow/ExplorationModel please note that all documentation on how to load, store and extend the model (i.e. a Jupyter-notebook with examples) is placed at that repository.
